@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Dashboard • Invoice System</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="topbar" id="topbar"></div>
+
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <b>Pending</b>
+        <h2 id="pending" style="margin:8px 0 0;">0</h2>
+      </div>
+      <div class="card">
+        <b>Approved</b>
+        <h2 id="approved" style="margin:8px 0 0;">0</h2>
+      </div>
+      <div class="card">
+        <b>Rejected</b>
+        <h2 id="rejected" style="margin:8px 0 0;">0</h2>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:12px;">
+      <b>Recent Documents</b>
+      <div style="margin-top:10px;" id="list"></div>
+      <small>Go to <b>Approvals</b> to approve/reject by role & stage.</small>
+    </div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

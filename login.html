@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Login • Invoice System</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="container">
+    <div class="card" style="max-width:520px;margin:60px auto;">
+      <h2 style="margin:0 0 6px;">Login</h2>
+      <small>Use demo accounts below (password: <b>1234</b>)</small>
+      <hr/>
+
+      <form id="loginForm">
+        <label>Email</label>
+        <input id="email" placeholder="admin@test.com" />
+        <label>Password</label>
+        <input id="pass" type="password" placeholder="1234" />
+        <button style="margin-top:10px;">Sign in</button>
+      </form>
+
+      <p id="msg" class="msg"></p>
+
+      <hr/>
+      <div class="card" style="background:rgba(0,0,0,.18)">
+        <b>Demo accounts</b>
+        <ul>
+          <li>admin@test.com</li>
+          <li>reviewer@test.com</li>
+          <li>manager@test.com</li>
+          <li>finance@test.com</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

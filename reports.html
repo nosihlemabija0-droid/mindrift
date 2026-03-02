@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Reports • Invoice System</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="topbar" id="topbar"></div>
+
+  <div class="container">
+    <div class="card">
+      <h2 style="margin:0 0 6px;">Reports</h2>
+      <small>Filter by status/vendor/date. Shows totals + VAT.</small>
+      <hr/>
+
+      <div class="grid" style="grid-template-columns: repeat(4, 1fr);">
+        <div>
+          <label>Status</label>
+          <select id="status">
+            <option value="">All</option>
+            <option value="pending">pending</option>
+            <option value="approved">approved</option>
+            <option value="rejected">rejected</option>
+          </select>
+        </div>
+        <div>
+          <label>Vendor</label>
+          <input id="vendor" placeholder="ACME Supplies"/>
+        </div>
+        <div>
+          <label>Date From</label>
+          <input id="from" placeholder="2026-02-01"/>
+        </div>
+        <div>
+          <label>Date To</label>
+          <input id="to" placeholder="2026-03-31"/>
+        </div>
+      </div>
+
+      <div class="actions" style="margin-top:10px;">
+        <button id="runBtn">Generate</button>
+        <button id="exportBtn">Export JSON</button>
+      </div>
+
+      <p id="summary" class="msg"></p>
+      <div id="vendorList"></div>
+    </div>
+  </div>
+
+  <script src="js/store.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+</html>
